@@ -9,7 +9,7 @@
   "map": [
     "addon_config:rw"
   ],
-  "version": "0.40.0-1",
+  "version": "2026.1123.1",
   "name": "Redlib",
   "options": {
     "REDLIB_DEFAULT_THEME": "system",
