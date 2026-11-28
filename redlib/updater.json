@@ -5,6 +5,6 @@
   "repository": "jdeath/homeassistant-addons",
   "slug": "redlib",
   "source": "github",
-  "upstream_repo": "redlib-org/redlib",
-  "upstream_version": "0.40.0"
+  "upstream_repo": "Nachtalb/redlib",
+  "upstream_version": "2026.1123.1"
 }
