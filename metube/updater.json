@@ -1,10 +1,10 @@
 {
   "github_fulltag": "true",
-  "last_update": "2026-11-25",
+  "last_update": "2026-12-07",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "metube",
   "source": "dockerhub",
   "upstream_repo": "alexta69/metube",
-  "upstream_version": "2026.11.24"
+  "upstream_version": "2026.12.07"
 }
