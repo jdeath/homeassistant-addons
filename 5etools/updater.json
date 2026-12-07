@@ -1,11 +1,11 @@
 {
   "github_fulltag": "false",
-  "last_update": "2026-12-02",
+  "last_update": "2026-12-07",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "5etools",
   "source": "github",
   "upstream_repo": "5etools-mirror-3/5etools-img",
-  "upstream_version": "2.41.4",
+  "upstream_version": "2.42.0",
   "paused": "false"
 }
