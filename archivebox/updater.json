@@ -1,10 +1,10 @@
 {
   "github_fulltag": "false",
-  "last_update": "2026-12-01",
+  "last_update": "2026-12-04",
   "repository": "jdeath/homeassistant-addons",
   "slug": "archivebox",
   "source": "dockerhub",
   "dockerhub_by_date": "true",
   "upstream_repo": "archivebox/archivebox",
-  "upstream_version": "sha-fd4425b27107-2026-12-01"
+  "upstream_version": "sha-ff0d8ec6e011-2026-12-04"
 }
