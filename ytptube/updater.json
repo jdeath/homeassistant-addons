@@ -1,10 +1,10 @@
 {
   "github_fulltag": "true",
-  "last_update": "2026-11-30",
+  "last_update": "2026-12-07",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "ytptube",
   "source": "github",
   "upstream_repo": "arabcoders/ytptube",
-  "upstream_version": "v2.8.3"
+  "upstream_version": "v2.8.4"
 }

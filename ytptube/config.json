@@ -10,7 +10,7 @@
     "addon_config:rw",
     "media:rw"
   ],
-  "version": "v2.8.3",
+  "version": "v2.8.4",
   "name": "ytptube",
   "environment": {
     "PUID": "1000",
