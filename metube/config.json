@@ -9,7 +9,7 @@
     "share:rw",
     "media:rw"
   ],
-  "version": "2026.12.07",
+  "version": "2026.12.08",
   "name": "metube",
   "options": {
     "DELETE_FILE_ON_TRASHCAN": false,
