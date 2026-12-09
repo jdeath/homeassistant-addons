@@ -1,5 +1,5 @@
 name: Bedrock Server Manager
-version: "4.1.0"
+version: "4.1.1"
 upstream: "3.10.5"
 slug: bedrockservermanager
 description: >-
