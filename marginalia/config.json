@@ -13,7 +13,7 @@
     "addon_config:rw"
   ],
   "image": "ghcr.io/enerccio/marginalia",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "name": "Marginalia",
   "options": {},
   "ports": {
