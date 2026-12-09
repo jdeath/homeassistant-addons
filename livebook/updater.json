@@ -1,11 +1,11 @@
 {
   "github_fulltag": "false",
-  "last_update": "2026-11-25",
+  "last_update": "2026-12-09",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "livebook",
   "source": "github",
   "upstream_repo": "livebook-dev/livebook",
-  "upstream_version": "0.19.11",
+  "upstream_version": "0.19.12",
   "paused": "false"
 }
