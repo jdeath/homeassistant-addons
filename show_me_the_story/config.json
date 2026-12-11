@@ -9,7 +9,7 @@
   "map": [
     "addon_config:rw"
   ],
-  "version": "v4.0.2",
+  "version": "v4.1.0",
   "name": "Show Me The Story",
   "ports": {
     "48090/tcp": "48090"
