@@ -1,10 +1,10 @@
 {
   "github_fulltag": "false",
-  "last_update": "2026-10-22",
+  "last_update": "2026-12-11",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "redlib",
   "source": "github",
   "upstream_repo": "Nachtalb/redlib",
-  "upstream_version": "2026.1123.1"
+  "upstream_version": "2026.1210.1"
 }
