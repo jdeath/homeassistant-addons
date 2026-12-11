@@ -1,11 +1,11 @@
 {
   "github_fulltag": "false",
-  "last_update": "29-01-2025",
+  "last_update": "2026-12-11",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "freebeegee",
   "source": "github",
   "upstream_repo": "ludus-leonis/FreeBeeGee",
-  "upstream_version": "0.24.0",
+  "upstream_version": "0.24.1",
   "paused": "false"
 }
