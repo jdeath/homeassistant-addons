@@ -1,11 +1,11 @@
 {
   "github_fulltag": "false",
-  "last_update": "2026-11-23",
+  "last_update": "2026-12-14",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "stirling-pdf",
   "source": "github",
   "upstream_repo": "Stirling-Tools/Stirling-PDF",
-  "upstream_version": "3.5.0",
+  "upstream_version": "3.6.1",
   "paused": "false"
 }
