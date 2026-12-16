@@ -10,7 +10,7 @@
     "addon_config:rw"
   ],
   "init": "false",
-  "version": "v12.3.1",
+  "version": "v12.3.2",
   "name": "mitmproxy",
   "options": {},
   "ports": {
