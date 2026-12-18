@@ -3,6 +3,6 @@
   "slug": "searxng_with_mcp",
   "source": "dockerhub",
   "upstream_repo": "searxng/searxng",
-  "upstream_version": "2026.12.12-782b59810",
-  "last_update": "2026-12-14"
+  "upstream_version": "2026.12.16-8394d4f5b",
+  "last_update": "2026-12-18"
 }
