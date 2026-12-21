@@ -1,11 +1,11 @@
 {
   "github_fulltag": "false",
-  "last_update": "2026-11-02",
+  "last_update": "2026-12-21",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "vaultwarden",
   "source": "github",
   "upstream_repo": "dani-garcia/vaultwarden",
-  "upstream_version": "1.37.5",
+  "upstream_version": "1.38.0",
   "paused": "false"
 }
