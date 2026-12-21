@@ -1,11 +1,11 @@
 {
   "github_fulltag": "true",
-  "last_update": "2026-12-14",
+  "last_update": "2026-12-21",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "hrconvert2",
   "source": "dockerhub",
   "upstream_repo": "zelon88/hrconvert2",
-  "upstream_version": "v4.4.6",
+  "upstream_version": "v4.4.8",
   "paused": "false"
 }
