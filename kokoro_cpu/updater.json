@@ -1,11 +1,11 @@
 {
   "github_fulltag": "true",
-  "last_update": "2026-11-08",
+  "last_update": "2026-12-25",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "kokorucpu",
   "source": "github",
   "upstream_repo": "remsky/Kokoro-FastAPI",
-  "upstream_version": "v0.10.0",
+  "upstream_version": "v0.11.0",
   "paused": "false"
 }
