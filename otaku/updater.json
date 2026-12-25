@@ -1,10 +1,10 @@
 {
   "github_fulltag": "true",
-  "last_update": "2026-12-21",
+  "last_update": "2026-12-25",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "otaku",
   "source": "github",
   "upstream_repo": "enclavum/otaku",
-  "upstream_version": "v0.12.1"
+  "upstream_version": "v0.12.2"
 }
