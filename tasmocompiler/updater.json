@@ -1,11 +1,11 @@
 {
   "github_fulltag": "false",
-  "last_update": "2026-12-23",
+  "last_update": "2026-12-28",
   "repository": "jdeath/homeassistant-addons",
   "slug": "metube",
   "source": "dockerhub",
   "dockerhub_list_size": "10",
   "upstream_repo": "benzino77/tasmocompiler",
-  "upstream_version": "14.1.0",
+  "upstream_version": "14.2.0",
   "dockerhub_by_date": "false"
 }
