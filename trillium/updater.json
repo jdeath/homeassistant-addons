@@ -5,6 +5,6 @@
   "slug": "trilium",
   "source": "github",
   "github_exclude": "clipper",
-  "upstream_repo": "zadam/trilium",
+  "upstream_repo": "TriliumNext/Trilium",
   "upstream_version": "v0.108.1"
 }
