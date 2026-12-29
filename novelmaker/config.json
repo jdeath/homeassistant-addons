@@ -1,0 +1,27 @@
+{
+  "arch": [
+    "amd64",
+    "aarch64"
+  ],
+  "boot": "auto",
+  "description": "A local writing app for novels, with AI help built into the manuscript. Novelmaker runs in your browser keeps everything in a single SQLite file on your computer. It works with the AI models you choose: through OpenRouter or Venice.AI, or with a model running on your own machine ",
+  "environment": {},
+  "map": [
+    "addon_config:rw"
+  ],
+  "version": "latest",
+  "name": "novelmaker",
+  "ports": {
+    "3000/tcp": "3000"
+  },
+  "ports_description": {
+    "3000/tcp": "Web interface"
+  },
+  "slug": "novelmaker",
+  "startup": "services",
+  "upstream": "latest",
+  "url": "https://github.com/jdeath/homeassistant-addons",
+  "webui": "[PROTO:ssl]://[HOST]:[PORT:3000]",
+  "ingress": false,
+  "ingress_port": 3000
+}
