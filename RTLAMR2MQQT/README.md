@@ -63,6 +63,12 @@ This has been tested and used with the following hardware (you can get it on Ama
 
 ## Troubleshooting
 
+I have found version 0.9.1 of rtlamr do not work as well. The easiest fix is to download v0.9.1 for your architecture, but it in /config/rtlamr2mqtt and add this to the start of your rtl2mqtt.sh file in that directory:
+```
+cp /config/rtlamr2mqtt/rtlamr /go/bin/rtlamr
+chmod 755 /go/bin/rtlamr
+```
+
 If you see this error:
 
 > Kernel driver is active, or device is claimed by second instance of librtlsdr.
