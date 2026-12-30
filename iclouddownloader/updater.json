@@ -1,9 +1,9 @@
 {
   "github_fulltag": "true",
-  "last_update": "2026-12-28",
+  "last_update": "2026-12-30",
   "repository": "jdeath/homeassistant-addons",
   "slug": "iclouddownloader",
   "source": "pip",
   "upstream_repo": "icloudpd",
-  "upstream_version": "1.37.0"
+  "upstream_version": "1.37.1"
 }
