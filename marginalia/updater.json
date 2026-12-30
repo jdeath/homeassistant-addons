@@ -1,11 +1,11 @@
 {
   "github_fulltag": "false",
-  "last_update": "2026-12-23",
+  "last_update": "2026-12-30",
   "beta": "false",
   "repository": "jdeath/homeassistant-addons",
   "slug": "marginalia",
   "source": "github",
   "upstream_repo": "Enerccio/Marginalia",
-  "upstream_version": "1.13.0",
+  "upstream_version": "1.14.0",
   "paused": "false"
 }
