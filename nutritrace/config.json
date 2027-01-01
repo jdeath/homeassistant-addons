@@ -2,8 +2,11 @@
   "name": "NutriTrace",
   "slug": "nutritrace",
   "description": "Self-hosted personal nutrition tracker",
-  "version": "1.4.0",
-  "arch": ["amd64", "aarch64"],
+  "version": "1.5.0",
+  "arch": [
+    "amd64",
+    "aarch64"
+  ],
   "boot": "manual",
   "startup": "application",
   "map": [
